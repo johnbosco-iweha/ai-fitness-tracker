@@ -15,3 +15,9 @@ Johnbosco Iweha
 ## Development Status
 
 Initial project setup.
+
+## Development Status
+
+Project setup and GitHub integration completed.
+
+Development is currently in the planning and architecture stage.
