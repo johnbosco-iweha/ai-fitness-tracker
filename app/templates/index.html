@@ -3,13 +3,170 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Fitness Tracker</title>
+
+    <title>Dashboard | AI Fitness Tracker</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
+
 <body>
-    <h1>AI-Integrated Fitness Tracking System</h1>
 
-    <p>Welcome to your personal fitness tracking platform.</p>
+    <div class="dashboard-layout">
 
-    <p>Track your activities, monitor your progress, and receive smart fitness recommendations.</p>
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>Fit<span>AI</span></h2>
+                <p>SMART FITNESS TRACKER</p>
+            </div>
+
+            <nav class="navigation">
+
+                <p class="nav-heading">MENU</p>
+
+                <a href="/" class="nav-link active">
+                    Dashboard
+                </a>
+
+                <a href="#" class="nav-link">
+                    Activity Tracking
+                </a>
+
+                <a href="#" class="nav-link">
+                    Workout History
+                </a>
+
+                <a href="#" class="nav-link">
+                    AI Recommendations
+                </a>
+
+                <a href="#" class="nav-link">
+                    Recovery & Readiness
+                </a>
+
+                <p class="nav-heading">ACCOUNT</p>
+
+                <a href="#" class="nav-link">
+                    My Profile
+                </a>
+
+                <a href="#" class="nav-link">
+                    Settings
+                </a>
+
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>AI Fitness Tracker</p>
+                <small>Your fitness journey starts here.</small>
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Top Header -->
+            <header class="top-header">
+
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Welcome back! Here's your fitness overview.</p>
+                </div>
+
+                <div class="user-profile">
+                    <div class="user-avatar">U</div>
+
+                    <div>
+                        <h4>User</h4>
+                        <small>Fitness Member</small>
+                    </div>
+                </div>
+
+            </header>
+
+
+            <!-- Dashboard Content -->
+            <section class="dashboard-content">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Overview</h2>
+                        <p>Monitor your fitness progress.</p>
+                    </div>
+                </div>
+
+
+                <!-- Statistics Cards -->
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <p>Total Activities</p>
+                        <h2>0</h2>
+                        <small>Activities recorded</small>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>Active Minutes</p>
+                        <h2>0</h2>
+                        <small>Minutes completed</small>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>Calories Burned</p>
+                        <h2>0</h2>
+                        <small>Estimated calories</small>
+                    </div>
+
+                    <div class="stat-card">
+                        <p>Readiness Score</p>
+                        <h2>--</h2>
+                        <small>Awaiting activity data</small>
+                    </div>
+
+                </div>
+
+
+                <!-- Dashboard Panels -->
+                <div class="dashboard-grid">
+
+                    <div class="dashboard-panel activity-panel">
+                        <h3>Recent Activity</h3>
+
+                        <p class="empty-state">
+                            No activities recorded yet.
+                        </p>
+                    </div>
+
+                    <div class="dashboard-panel recommendation-panel">
+                        <h3>Smart Recommendations</h3>
+
+                        <p class="empty-state">
+                            Your personalised fitness recommendations
+                            will appear here.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- Bottom Panel -->
+                <div class="dashboard-panel progress-panel">
+                    <h3>Fitness Progress</h3>
+
+                    <p class="empty-state">
+                        Your progress report will appear here
+                        as you record activities.
+                    </p>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
 </body>
 </html>
